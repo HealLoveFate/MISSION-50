@@ -36,6 +36,7 @@ button.big:disabled{opacity:0;pointer-events:none}
 #win h1{font-size:clamp(14px,min(5vw,8vmin),38px);animation:flash .4s steps(1) infinite}
 #win h2{font-weight:400;font-size:clamp(14px,min(4.6vw,6.4vmin),32px);line-height:1.7;background:#12062bd9;padding:.6em .4em;border:4px solid var(--gold);box-shadow:0 0 36px var(--gold)}
 @keyframes flash{0%{color:var(--gold);text-shadow:4px 4px 0 var(--pink)}33%{color:var(--cyan);text-shadow:4px 4px 0 #5b2bd9}66%{color:#fff;text-shadow:4px 4px 0 #ff8a00}}
+@media (max-height:500px){#win .panel{gap:8px}#win h2{font-size:14px;line-height:1.6}#champ{height:64px}#win button.big{font-size:13px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </head>
@@ -66,7 +67,7 @@ button.big:disabled{opacity:0;pointer-events:none}
 <div id="win" class="screen"><div class="panel">
   <h1>CONGRAGULATIONS!!!</h1>
   <canvas id="champ" width="48" height="60" aria-label="The hero celebrating on top of planet Earth"></canvas>
-  <h2>THERE'S NO MORE SHIT THIS YEAR!!!!!!!!!!!</h2>
+  <h2>No more shitty stuff this year, and absolutely no shit in 2027!</h2>
   <button class="big" id="againBtn">PLAY AGAIN</button>
 </div></div>
 
